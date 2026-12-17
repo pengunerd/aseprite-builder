@@ -79,6 +79,8 @@ jobs:
             unzip Skia-Windows-Release-x64.zip -d skia
           elif [[ "${{ runner.os }}" == "macOS" ]] ; then
             wget https://github.com/aseprite/skia/releases/download/m124-08a5439a6b/Skia-macOS-Release-arm64.zip
+            sudo apt-get update -qq
+            sudo apt-get install -y unzip
             unzip Skia-macOS-Release-arm64.zip -d skia
           else
             wget https://github.com/aseprite/skia/releases/download/m124-08a5439a6b/Skia-Linux-Release-x64.zip
